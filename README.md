@@ -5,7 +5,7 @@ Built for music bots, lightweight deployments, and simple plan-based access cont
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/TEAM-ISTKHAR/Api)
+[![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/Yewsdhi/YOUTUBE)
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new)
 
 BetaAPI resolves YouTube URLs or search queries and returns metadata plus a direct stream URL. The companion Telegram bot creates API keys, tracks usage, handles plan upgrades, and provides a small admin workflow.
